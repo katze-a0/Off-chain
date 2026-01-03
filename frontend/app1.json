@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "frontend",
+    "slug": "frontend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "edgeToEdgeEnabled": true,
+    "plugins": [
+      "react-native-ble-plx"
+    ]
+  },
+  "web": {
+    "favicon": "./assets/favicon.png"
+  }
+}
